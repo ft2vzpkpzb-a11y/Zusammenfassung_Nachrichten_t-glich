@@ -15,7 +15,7 @@ from functools import lru_cache
 from pathlib import Path
 
 ASSETS = Path(__file__).resolve().parent.parent / "assets"
-# Das Symbol stammt aus einer 1024-px-Vorlage (mit Higgsfield erzeugt); alle
+# Das Symbol (Zeitung mit Sonnenaufgang) stammt aus einer 1024-px-Vorlage; alle
 # Größen sind daraus verkleinert. „maskable“ hat Rand für Androids Kreismaske.
 SYMBOLE = [
     "icon-192.png",
