@@ -1,5 +1,5 @@
 const CACHE = 'briefing-v4';
-const VORRAT = ["./index.html", "./manifest.webmanifest", "./icon-192.png?v=3bb2c137", "./icon-512.png?v=a5e17f67", "./apple-touch-icon.png?v=b8a400f6", "./favicon-32.png?v=87ee20b2"];
+const VORRAT = ["./index.html", "./manifest.webmanifest", "./icon-192.png?v=4759c675", "./icon-512.png?v=57a3d436", "./apple-touch-icon.png?v=3c0ac3ac", "./favicon-32.png?v=c10b8e18"];
 
 self.addEventListener('install', (e) => {
   // Beim ersten Besuch gleich ablegen — sonst steht offline nichts bereit.
